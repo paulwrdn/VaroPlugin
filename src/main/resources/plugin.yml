@@ -1,0 +1,48 @@
+name: VaroPlugin
+version: '1.0'
+main: de.paulwrdn.varo.Main
+api-version: '1.21'
+authors: [ paul_wrdn ]
+
+commands:
+  spawns:
+    description: Generiert die Spawns in einer KreisForm
+    usage: /generate <radius> <anzahl>
+  team:
+    description: Steuert die Teams
+    usage: /team <add/create/delete/remove/list>
+  player:
+    description: Steuert die Spieler
+    usage: /player <register/delete/info/setKills/revive>
+  invsee:
+    description: Öffnet das Inventar eines Spielers
+    usage: /invsee <player>
+  vanish:
+    description: Versteckt/Zeigt einen Spieler
+    usage: /vanish <player>
+  setworldspawn:
+    description: Setzt den WorldSpawn an deiner Position
+    usage: /setworldspawn
+  start:
+    description: Startet das Spiel
+    usage: /start
+  clearchat:
+    description: Entfernt alle nachrichten aus dem Chat
+    usage: /clearchat
+  ping:
+    description: Zeigt den Ping eines Spielers an
+    usage: /ping <player>
+  sort:
+    description: Sortiert die Spieler in ihre Spawns
+    usage: /sort
+  finale:
+    description: Startet das finale
+    usage: /finale
+  startinv:
+    description: Öffnet ein menü zur Bearbeitung des StartInventars
+  setrole:
+    description: Setzt die Rolle eines Spielers
+  portal:
+  reset:
+  combat:
+
